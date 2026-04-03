@@ -1,0 +1,12 @@
+venv/
+__pycache__/
+*.pyc
+*.h5
+*.onnx
+*.tflite
+data/raw/
+data/processed/
+.env
+mlruns/
+*.zip
+*.csv
